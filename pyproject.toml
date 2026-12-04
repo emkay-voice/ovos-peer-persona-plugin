@@ -31,6 +31,7 @@ test = ["pytest", "ovos-persona", "ovos-workshop", "ovos-PHAL-plugin-peers>=0.0.
 Homepage = "https://github.com/emkay-voice/ovos-peer-persona-plugin"
 Issues = "https://github.com/emkay-voice/ovos-peer-persona-plugin/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-peer-persona-plugin/main/icon.png"
 
 [project.entry-points."opm.agents.chat"]
 "ovos-chat-peer-persona-plugin" = "ovos_peer_persona.chat:PeerPersonaChat"

@@ -1,4 +1,4 @@
-# Peer persona – a persona another device lends, as your own
+# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> Peer persona – a persona another device lends, as your own
 
 A tablet can't run a large model; the house can. With
 [ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)
