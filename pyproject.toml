@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-peer-persona-plugin"
+version = "0.0.1a1"
+description = "OpenVoiceOS: a persona another device lends (ovos-PHAL-plugin-peers) as a persona of your own - a solver for ovos-persona that asks it, and a PHAL plugin that adds it while it is lent"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "persona", "solver", "phal", "peers", "llm", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "ovos-plugin-manager>=2.6.1a1",
+    "ovos-bus-client",
+    "ovos-utils",
+    "ovos-config",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-persona", "ovos-workshop", "ovos-PHAL-plugin-peers>=0.0.1a11"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-peer-persona-plugin"
+Issues = "https://github.com/emkay-voice/ovos-peer-persona-plugin/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."opm.agents.chat"]
+"ovos-chat-peer-persona-plugin" = "ovos_peer_persona.chat:PeerPersonaChat"
+
+[project.entry-points."opm.phal"]
+"ovos-PHAL-plugin-peer-persona" = "ovos_peer_persona.phal:PeerPersonaPlugin"
+
+[tool.setuptools]
+packages = ["ovos_peer_persona"]
