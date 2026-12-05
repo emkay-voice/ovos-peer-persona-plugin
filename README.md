@@ -1,8 +1,5 @@
 # <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> Peer persona – a persona another device lends, as your own
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
 A tablet can't run a large model; the house can. With
 [ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)
 a device lends its [ovos-persona](https://github.com/OpenVoiceOS/ovos-persona)
