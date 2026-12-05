@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-peer-persona-plugin"
-version = "0.0.1a1"
+version = "0.1.0"
 description = "OpenVoiceOS: a persona another device lends (ovos-PHAL-plugin-peers) as a persona of your own - a solver for ovos-persona that asks it, and a PHAL plugin that adds it while it is lent"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -25,7 +25,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest", "ovos-persona", "ovos-workshop", "ovos-PHAL-plugin-peers>=0.0.1a11"]
+test = ["pytest", "ovos-persona", "ovos-workshop", "ovos-PHAL-plugin-peers>=0.1.0"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-peer-persona-plugin"
