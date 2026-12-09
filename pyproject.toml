@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-peer-persona-plugin"
-version = "0.1.0"
+version = "0.1.1"
 description = "OpenVoiceOS: a persona another device lends (ovos-PHAL-plugin-peers) as a persona of your own - a solver for ovos-persona that asks it, and a PHAL plugin that adds it while it is lent"
 readme = "README.md"
 license = {text = "Apache-2.0"}
