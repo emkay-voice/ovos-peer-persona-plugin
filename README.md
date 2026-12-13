@@ -69,6 +69,10 @@ the fallbacks as before.
   bus; on a normal OVOS, where PHAL and ovos-core are separate processes, it
   connects to the bus itself.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Emkay's discussions](https://github.com/orgs/emkay-voice/discussions) – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-peer-persona-plugin/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained
