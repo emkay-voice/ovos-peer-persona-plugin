@@ -1,0 +1,29 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.peers.borrow.update:
+    when: 'local only: the text of what was asked would leave the device'
+    data: '{borrow, ns}'
+  ovos.peers.get:
+    when: at start – who this device borrows ovos.persona from
+  ovos.persona.deregister:
+    when: the lender's personas as files here, and registered; the rest gone
+    data: '{persona_id}'
+  ovos.persona.list:
+    when: asks the local ovos-persona for its personas
+  ovos.persona.query:
+    when: asks the house's persona a question (through peers)
+    data: '{persona_id, utterance}'
+  ovos.persona.register:
+    when: the lender's personas as files here, and registered; the rest gone
+    data: '{persona, persona_id}'
+listens:
+  ovos.local_only:
+    does: 'local only: the text of what was asked would leave the device'
+  ovos.peers.changed:
+    does: follows who lends ovos.persona – switches the house's persona on or off here
+  ovos.peers.get.response:
+    does: 'the answer: the devices peers knows, and what they offer'
+  ovos.persona.list.response:
+    does: the answer to ovos.persona.list, which it asked
