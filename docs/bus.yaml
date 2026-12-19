@@ -3,7 +3,7 @@
 
 emits:
   ovos.peers.borrow.update:
-    when: 'local only: the text of what was asked would leave the device'
+    when: stops borrowing ovos.persona when local only is turned on
     data: '{borrow, ns}'
   ovos.peers.get:
     when: at start – who this device borrows ovos.persona from
@@ -20,7 +20,7 @@ emits:
     data: '{persona, persona_id}'
 listens:
   ovos.local_only:
-    does: 'local only: the text of what was asked would leave the device'
+    does: stops asking the house's assistant while local only is on – the question would leave the device
   ovos.peers.changed:
     does: follows who lends ovos.persona – switches the house's persona on or off here
   ovos.peers.get.response:
